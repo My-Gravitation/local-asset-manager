@@ -6,14 +6,17 @@
     直接索引现有硬盘目录 · 绝不搬运和锁定原文件 · 支持瀑布流、三栏拖拽归档、6 级评分、双内核/全景视频与随文件夹迁移
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square" alt="Windows x64" />
-    <img src="https://img.shields.io/badge/Release-v0.33.0-2EA44F?style=flat-square" alt="Release v0.33.0" />
+    <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64%20%7C%20Android-0078D6?style=flat-square" alt="Windows x64 & Android" />
+    <img src="https://img.shields.io/badge/Release-v0.33.1-2EA44F?style=flat-square" alt="Release v0.33.1" />
     <img src="https://img.shields.io/badge/Architecture-Local--First%20%C2%B7%20SQLite-4B5563?style=flat-square" alt="Local-First SQLite" />
+    <img src="https://img.shields.io/badge/License-Proprietary%20(Personal%20Only)-B91C1C?style=flat-square" alt="Proprietary License" />
   </p>
   <p>
-    <a href="https://github.com/My-Gravitation/local-asset-manager/releases/latest"><strong>📦 下载最新版安装程序（v0.33.0 Setup）</strong></a>
+    <a href="https://github.com/My-Gravitation/local-asset-manager/releases/latest"><strong>📦 下载最新版安装程序（Windows v0.33.1 & Android v0.8.0）</strong></a>
     ·
     <a href="https://github.com/My-Gravitation/local-asset-manager/releases">查看全部版本发布说明</a>
+    ·
+    <a href="https://github.com/My-Gravitation/local-asset-manager/blob/main/LICENSE">许可协议</a>
   </p>
 </div>
 
@@ -47,18 +50,18 @@
 | **多格式与全景支持** | **图片**：主流格式原图自定义协议流式加载；<br>**视频**：支持 **Chromium** 原片直解与 **FFmpeg** 独立内核切换、倍速与拖拽定位，支持 **180° / 360° 等距柱状全景视频**（单目/左右/上下）拖拽环顾；<br>**压缩包漫画 & 设计稿**：原生只读提取 `ZIP / CBZ / RAR / CBR` 首图封面（数值自然排序）及 `PSD / PSB` 合成缩略图。 |
 | **6 级星心评分 & 标签** | 顶栏、卡片、检查器、看图底栏全联动 `★ ★ ★ ★ ★ ♥`（1–5 星 + 第 6 级 ❤️ 最爱）；回车快速打标、逗号批量添加；删除标签先入回收站，恢复时连同关联与祖先一并还原。 |
 | **安全文件操作 & 回收站** | 移动前预演清单确认、冲突永不静默覆盖（跳过或自动重命名）、跨盘复制大小校验后删源、支持撤销移动；**应用内素材回收站**支持查看大图与流式播视频，并可连同标签/评分一键还原；**重复检测**先尺寸预筛再分块 SHA-256。 |
-| **多库切换 & 局域网同步** | 支持“一素材文件夹一独立库”，左上角下拉一键切库或原地新建；内置受控局域网 HTTP 同步服务，可协同手机端浏览图库、打分打标、分类与管回收站。 |
+| **多库切换 & 局域网协同** | 支持“一素材文件夹一独立库”，左上角下拉一键切库或原地新建；内置受控局域网 HTTP 同步服务，协同 **Android 配套客户端（v0.8.0）** 浏览目录、播放转码串流视频、看图展开文件夹墙拖拽整理、打分打标与管回收站。 |
 
 ---
 
 ## 📦 下载与快速开始
 
-1. 前往 [**Releases 页面**](https://github.com/My-Gravitation/local-asset-manager/releases/latest) 下载 Windows x64 安装程序 `LocalAssetManager-0.33.0-setup.exe`，并在 PowerShell 核对页面提供的 **SHA-256** 校验值：
+1. 前往 [**Releases 页面**](https://github.com/My-Gravitation/local-asset-manager/releases/latest) 下载 Windows x64 安装程序 `LocalAssetManager-0.33.1-setup.exe`（如使用手机端协同管理，请一并更新配套安卓安装包 `LocalAssetManager-0.8.0-trial.apk`），并在 PowerShell 核对页面提供的 **SHA-256** 校验值：
    ```powershell
-   Get-FileHash .\LocalAssetManager-0.33.0-setup.exe -Algorithm SHA256
+   Get-FileHash .\LocalAssetManager-0.33.1-setup.exe -Algorithm SHA256
    ```
 2. 运行安装向导（NSIS 非静默向导，支持自选安装路径；卸载程序会自动保留用户资料目录）。
-3. 启动软件后选择你的素材文件夹即可完成建库与索引。
+3. 启动软件后选择你的素材文件夹即可完成建库与索引；若需手机局域网看视频与拖拽整理，请在桌面端同步升级至 `v0.33.1` 并开启局域网同步与同权控制。
 
 > [!NOTE]
 > 当前测试版安装程序尚未附带商业代码签名。如首次运行触发 Windows SmartScreen 拦截，请在确认 SHA-256 与发布页一致后点击 **「更多信息」 → 「仍要运行」**。
@@ -85,3 +88,11 @@
 - `<素材目录>/.lam-library/index.db`：可重建的本地 SQLite 资产索引（删除后可重新扫描重建）。
 - `<素材目录>/.media_meta/`：用户手写整理成果副本（标签树、评分、虚拟文件夹归属及 `trash/` 回收文件），自动与索引双向同步，扫描与监听自动跳过。
 - **备份方法**：退出软件后，直接连同素材根目录下的 `.lam-library` 与 `.media_meta` 一起备份或拷贝至新设备，即可无损继承全部整理结果。
+
+---
+
+## 📜 版权与许可协议
+
+`Copyright (c) 2026 My-Gravitation. All Rights Reserved.`
+
+本项目**不开源**。仅允许个人用户免费下载官方发布的安装包及查看本仓库内容，用于个人学习与个人非商业用途；未经版权所有者事先书面许可，**严禁对代码、安装包、文档或界面资源进行修改、二次开发、衍生创作、重新打包/二次分发、去除署名以及任何形式的商业使用**。完整条款见 [LICENSE](./LICENSE)。
