@@ -1,0 +1,43 @@
+Local Asset Manager 专有软件许可协议（仅限个人免费使用）
+Proprietary License (Personal Non-Commercial Use Only)
+
+Copyright (c) 2026 My-Gravitation. All Rights Reserved.
+
+1. 允许范围（Permitted Use）
+本软件及本仓库所有内容并非开源软件。在严格遵守本协议全部条款的前提下，仅允许个人用户免费下载官方发布的安装包或查看本仓库内容，用于个人学习及个人非商业用途。
+
+2. 禁止行为（Restrictions）
+未经版权所有者事先明确书面许可，严禁任何个人、组织或第三方平台从事以下行为：
+(a) 对本软件（包括但不限于源代码、二进制安装包、文档及界面资源）进行任何形式的修改、二次开发或制作衍生作品；
+(b) 重新打包、转售、镜像搬运或以任何方式向他人二次分发本软件及其修改版本；
+(c) 去除、隐藏或篡改本软件或文档中的任何版权声明、作者署名或许可提示；
+(d) 对本软件的二进制发行版进行反向工程、反编译、反汇编或试图提取未公开的内部实现用于竞争或分发；
+(e) 将本软件（含源码或安装包）用于任何商业用途、盈利性项目、SaaS/托管服务或收费分发。
+
+3. 所有权（Ownership）
+本软件及其全部知识产权归版权所有者独家所有。本协议不构成任何开源许可（Not Open Source），亦不向任何用户或第三方转让任何所有权或专利/商标/著作权许可。
+
+4. 免责声明（Disclaimer）
+本软件按“现状”（AS IS）提供，不附带任何明示或默示的担保（包括但不限于适销性、特定用途适用性及不侵权担保）。因使用或无法使用本软件而导致的任何直接或间接损失，版权所有者均不承担责任。
+
+5. 第三方组件（Third-Party Components）
+本软件所包含或引用的第三方开源组件受其各自适用的开源许可协议约束，详见相关说明文档。
+
+------------------------------------------------------------------------
+
+English Summary (For Reference)
+
+This software and repository are proprietary and NOT open source.
+Personal individuals are granted a limited, non-exclusive, non-transferable,
+revocable right solely to view this repository and download official releases
+for free personal, non-commercial use.
+
+Without prior written permission from the copyright holder (My-Gravitation), you may NOT:
+- Modify, adapt, fork for redistribution, or create derivative works of the source
+  code, binaries, documentation, or UI assets;
+- Redistribute, repackage, mirror, or upload this software to third-party channels;
+- Remove or alter any copyright notice, attribution, or license terms;
+- Reverse engineer, decompile, or disassemble binary distributions;
+- Use this software or any part of it for commercial purposes.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
